@@ -62,3 +62,9 @@ Requires Node 20+, ffmpeg, the GitHub CLI (`gh`, signed in, to read PRs and issu
 - Links that open a new tab open in the same tab, so each run is one video.
 - Emulated users see still screenshots, so motion (transitions, animations) isn't tested; the report says so when a PR touches it.
 - Emulated users read every label, never get tired, and have no habits. They can't tell you how a change feels, or how it lands with people who've used WordPress for years.
+
+## Licence
+
+Copyright (C) 2026 Automattic. Emulated testing is free software: you can redistribute it and/or modify it under the terms of the GNU General Public License as published by the Free Software Foundation, either version 2 of the License or (at your option) any later version. It is distributed in the hope that it will be useful, but without any warranty; without even the implied warranty of merchantability or fitness for a particular purpose. See [LICENSE](LICENSE) for the full text.
+
+The tools it installs or uses (WordPress Playground, Playwright and Chromium, ffmpeg) are not part of this repository and keep their own licences.
