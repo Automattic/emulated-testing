@@ -1,0 +1,10 @@
+{
+  "name": "emulated-testing-engine",
+  "private": true,
+  "type": "module",
+  "description": "Engine for the Emulated testing plugin: disposable WordPress sites, a screenshot-only browser for blind runs, and clip making.",
+  "dependencies": {
+    "@wp-playground/cli": "^3.1.68",
+    "playwright": "^1.65.1"
+  }
+}

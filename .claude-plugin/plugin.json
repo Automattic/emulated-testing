@@ -1,0 +1,8 @@
+{
+  "name": "emulated-testing",
+  "version": "0.3.0",
+  "license": "GPL-2.0-or-later",
+  "description": "Emulated testing for Gutenberg PRs: simulated users who see only screenshots try the job a PR sets out to improve, on trunk and on the PR, and you get a verdict, evidence, side-by-side clips and a comment ready to paste. Not a replacement for user testing.",
+  "author": { "name": "Automattic" },
+  "keywords": ["usability", "testing", "wordpress", "gutenberg", "playwright", "playground"]
+}

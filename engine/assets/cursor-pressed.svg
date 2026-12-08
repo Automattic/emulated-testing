@@ -1,0 +1,13 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="120" height="120" viewBox="0 0 120 120">
+	<!-- Emulated testing's own pointer, drawn for this project (GPL-2.0-or-later).
+	     120 px for 2x video; the tip is at (40, 40), the hotspot clips.mjs expects. -->
+	<defs>
+		<filter id="shadow" x="-50%" y="-50%" width="200%" height="200%">
+			<feDropShadow dx="0" dy="2" stdDeviation="2.5" flood-color="#000" flood-opacity="0.35"/>
+		</filter>
+	</defs>
+	<g transform="translate(40 40) scale(1.8)" filter="url(#shadow)">
+		<path d="M0 0 L0 31 L7.2 24.6 L11.6 34.6 L16.4 32.5 L12 22.6 L21.6 22.6 Z"
+			fill="#111" stroke="#fff" stroke-width="2.4" stroke-linejoin="round" paint-order="stroke"/>
+	</g>
+</svg>

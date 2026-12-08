@@ -1,0 +1,12 @@
+{
+  "name": "emulated-testing",
+  "owner": { "name": "Automattic" },
+  "plugins": [
+    {
+      "name": "emulated-testing",
+      "source": "./",
+      "description": "Emulated testing for Gutenberg PRs, with simulated users. Not a replacement for user testing."
+    }
+  ],
+  "metadata": { "description": "The Emulated testing Claude Code plugin: quick, honest usability checks for small PRs." }
+}
